@@ -58,3 +58,12 @@ docsite/
 
 # Jupyter notebook
 .ipynb_checkpoints/
+
+# Local data / large artifacts (user-specific)
+outputs/
+paper/
+projects/
+models/
+data/
+fastmcp.log
+fastmcp.pid
